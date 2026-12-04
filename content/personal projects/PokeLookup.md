@@ -6,7 +6,7 @@ draft: false
 
 ## PokeLookup is a TTY client that searches the POKEAPI from the query.
 
-{{< figure src="static\images\personal project\Pokelook.png" alt="PokeLookup" class="post-img-center" >}}
+{{< figure src="static\images\personal-project\Pokelook.png" alt="PokeLookup" class="post-img-center" >}}
 
 
 PokeLookup: https://github.com/ethanol22-22/PokeLookup
