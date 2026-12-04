@@ -13,7 +13,7 @@ theme = "PaperMod"
   [params.profileMode]
     enabled = true
     title = "Ethan Website"
-    subtitle = "Welcome to my personal site and blog."
+    subtitle = "Welcome to my website!"
     imageUrl = "avatar.png"
     imageTitle = "Profile picture"
     imageWidth = 240
