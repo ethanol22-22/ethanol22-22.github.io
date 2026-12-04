@@ -1,0 +1,54 @@
+baseURL = "https://example.org/"
+languageCode = "en-us"
+title = "Ethan Dong"
+theme = "PaperMod"
+
+[params]
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+
+  [params.profileMode]
+    enabled = true
+    title = "Ethan Website"
+    subtitle = "Welcome to my personal site and blog."
+    imageUrl = "avatar.png"
+    imageTitle = "Profile picture"
+    imageWidth = 240
+    imageHeight = 240
+
+    [[params.profileMode.buttons]]
+      name = "About"
+      url = "/about/"
+
+    [[params.profileMode.buttons]]
+      name = "Posts"
+      url = "/posts/"
+
+    [[params.profileMode.buttons]]
+      name = "Resume"
+      url = "/resume/"
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/ethanol22-22"
+
+[[menu.main]]
+  identifier = "about"
+  name = "About"
+  url = "/about/"
+  weight = 20
+
+[[menu.main]]
+  identifier = "posts"
+  name = "Posts"
+  url = "/posts/"
+  weight = 10
+
+[[menu.main]]
+  identifier = "resume"
+  name = "Resume"
+  url = "/resume/"
+  weight = 20
