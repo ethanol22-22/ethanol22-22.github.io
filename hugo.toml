@@ -39,6 +39,10 @@ theme = "PaperMod"
     name = "github"
     url = "https://github.com/ethanol22-22"
 
+  [[params.socialIcons]]
+    name = "instagram"
+    url = "https://www.instagram.com/ethanoltwentytwo/"
+
 [[menu.main]]
   identifier = "about"
   name = "About"
