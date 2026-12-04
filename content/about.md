@@ -5,4 +5,8 @@ ShowReadingTime = false
 ShowBreadCrumbs = false
 +++
 
-Hello everyone! My name is Ethan Dong, I'm half Vietnamese and half Chinese, currently I am in the MVTHS Enginnering and Robotics shop, class of 2029.
+### Ethan Dong
+
+Hi everyone! I'm Ethan Dong, born in Massachusetts, I'm half Vietnamese and half Chinese, currenly I'm a student in the class of 2029 at the Medford High school and is attending the Medford Vocational Technical High School (MVTHS) Robotics and Enginnering program. Some things I like is: playing games, making stuff, and learning about science. 
+
+*fun fact: I have a twin brother!*
