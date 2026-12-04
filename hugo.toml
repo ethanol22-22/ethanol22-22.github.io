@@ -43,6 +43,10 @@ theme = "PaperMod"
     name = "instagram"
     url = "https://www.instagram.com/ethanoltwentytwo/"
 
+  [[params.socialIcons]]
+    name = "contact"
+    url = "mailto:edong29@medford.k12.ma.us"
+
 [[menu.main]]
   identifier = "about"
   name = "About"
