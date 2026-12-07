@@ -35,10 +35,6 @@ theme = "PaperMod"
       name = "Resume"
       url = "/resume/"
 
-    [[params.profileMode.buttons]]
-      name = "Archive"
-      url = "/archive/"
-
   [[params.socialIcons]]
     name = "github"
     url = "https://github.com/ethanol22-22"
@@ -74,9 +70,3 @@ theme = "PaperMod"
   name = "Resume"
   url = "/resume/"
   weight = 40
-
-[[menu.main]]
-  identifier = "archive"
-  name = "Archive"
-  url = "/archive/"
-  weight = 50
