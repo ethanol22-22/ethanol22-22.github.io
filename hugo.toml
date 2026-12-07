@@ -28,8 +28,8 @@ theme = "PaperMod"
       url = "/posts/"
 
     [[params.profileMode.buttons]]
-      name = "Personal Projects"
-      url = "/personal-projects/"
+      name = "Projects"
+      url = "/projects/"
 
     [[params.profileMode.buttons]]
       name = "Resume"
@@ -61,8 +61,8 @@ theme = "PaperMod"
 
 [[menu.main]]
   identifier = "personalprojects"
-  name = "Personal Projects"
-  url = "/personal-projects/"
+  name = "Projects"
+  url = "/projects/"
   weight = 30
 
 [[menu.main]]
