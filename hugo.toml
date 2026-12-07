@@ -28,12 +28,16 @@ theme = "PaperMod"
       url = "/posts/"
 
     [[params.profileMode.buttons]]
+      name = "Personal Projects"
+      url = "/personal-projects/"
+
+    [[params.profileMode.buttons]]
       name = "Resume"
       url = "/resume/"
 
     [[params.profileMode.buttons]]
-      name = "Personal Projects"
-      url = "/personal-projects/"
+      name = "Archive"
+      url = "/archive/"
 
   [[params.socialIcons]]
     name = "github"
@@ -60,13 +64,19 @@ theme = "PaperMod"
   weight = 20
 
 [[menu.main]]
-  identifier = "resume"
-  name = "Resume"
-  url = "/resume/"
-  weight = 30
-
-[[menu.main]]
   identifier = "personalprojects"
   name = "Personal Projects"
   url = "/personal-projects/"
+  weight = 30
+
+[[menu.main]]
+  identifier = "resume"
+  name = "Resume"
+  url = "/resume/"
   weight = 40
+
+[[menu.main]]
+  identifier = "archive"
+  name = "Archive"
+  url = "/archive/"
+  weight = 50
